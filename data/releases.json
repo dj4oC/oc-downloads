@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:18:47Z",
+  "generated_at": "2026-12-10T22:13:15Z",
   "ocis": [
     {
       "tag_name": "v8.2.4",
@@ -273,6 +273,11 @@
           "size": 76351992
         },
         {
+          "name": "ownCloud-7.2.0.20063-x86_64.AppImage.sha256",
+          "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.AppImage.sha256",
+          "size": 65
+        },
+        {
           "name": "ownCloud-7.2.0.20063-x86_64.AppImage.sha256.txt",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.AppImage.sha256.txt",
           "size": 65
@@ -301,6 +306,11 @@
           "name": "ownCloud-7.2.0.20063-x86_64.pkg.tbz.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.pkg.tbz.sig",
           "size": 65
+        },
+        {
+          "name": "ownCloud-7.2.0.20063.tar.xz",
+          "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063.tar.xz",
+          "size": 2243440
         },
         {
           "name": "ownCloud-7.2.0.20063.x64.GPO.msi",
@@ -385,6 +395,11 @@
           "name": "ownCloud-7.1.1.19543-x86_64.pkg.tbz.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543-x86_64.pkg.tbz.sig",
           "size": 65
+        },
+        {
+          "name": "ownCloud-7.1.1.19543.tar.xz",
+          "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543.tar.xz",
+          "size": 2209504
         },
         {
           "name": "ownCloud-7.1.1.19543.x64.GPO.msi",
