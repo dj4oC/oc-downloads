@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:41:07Z",
+  "generated_at": "2026-12-18T12:17:56Z",
   "ocis": [
     {
       "tag_name": "v8.2.4",
@@ -426,16 +426,16 @@
   ],
   "android": [
     {
-      "tag_name": "v4.8.4",
-      "name": "v4.8.4",
-      "published_at": "2026-08-31T14:47:29Z",
-      "html_url": "https://github.com/owncloud/android/releases/tag/v4.8.4",
-      "body": "- Security - Prevent bypassing passcode, pattern and biometric lock: [#4958](https://github.com/owncloud/android/issues/4958)",
+      "tag_name": "v5.0.0",
+      "name": "v5.0.0",
+      "published_at": "2026-12-17T13:50:43Z",
+      "html_url": "https://github.com/owncloud/android/releases/tag/v5.0.0",
+      "body": "- Security - Improved passcode during digit-count migration: https://github.com/owncloud/android/pull/5069 - Bugfix - Retried automatic uploads end in conflict: https://github.com/owncloud/android/issues/4451 - Bugfix - Spaces search filter for multi-personal accounts (Kiteworks accounts): https://g",
       "assets": [
         {
-          "name": "owncloud_4.8.4-original-release.apk",
-          "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.8.4/owncloud_4.8.4-original-release.apk",
-          "size": 14447953
+          "name": "owncloud_5.0.0-originalRelease.apk",
+          "browser_download_url": "https://github.com/owncloud/android/releases/download/v5.0.0/owncloud_5.0.0-originalRelease.apk",
+          "size": 11453223
         }
       ]
     }
